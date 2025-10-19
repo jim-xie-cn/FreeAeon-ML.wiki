@@ -27,7 +27,7 @@
 
    1. 启动h2o
 
-      假设h2o.jar文件在目录中./site-packages/h2o/backend/bin/)
+      运行以下命令（假设h2o.jar文件所在目录为./site-packages/h2o/backend/bin/）
   
       `java -jar ./site-packages/h2o/backend/bin/h2o.jar -ip 127.0.0.1 -port 54321 -flatfile /dev/null -nthreads 2`
 
