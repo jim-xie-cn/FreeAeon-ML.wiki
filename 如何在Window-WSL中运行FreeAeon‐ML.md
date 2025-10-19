@@ -1,4 +1,4 @@
-#1️⃣ 检查Java版本
+# 1️⃣ 检查Java版本
 1. 执行命令 `java -version`
 
    ✅如过输出类似openjdk version "17.0.x"，表示java可用
@@ -21,7 +21,7 @@
 
    检查默认的java版本: `java -version`
 
-#2️⃣  手工运行h2o
+# 2️⃣ 手工运行h2o
 
    在WSL下推荐H2o的单节点模式（-flatfile /dev/null -nthreads 2），避免网络多节点探测失败
 
