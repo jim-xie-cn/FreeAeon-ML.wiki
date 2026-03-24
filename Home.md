@@ -1,8 +1,10 @@
 # 📦 FreeAeon-ML 机器学习工具包 
 
 ## 项目文档
-- [使用帮助](https://github.com/jim-xie-cn/FreeAeon-ML/blob/main/docs/markdown/index.md)
+- [使用帮助(markdown)](https://github.com/jim-xie-cn/FreeAeon-ML/blob/main/docs/markdown/index.md)
+- [使用帮助(html)](https://jim-xie-cn.github.io/FreeAeon-ML/docs/html/index.html)
 - [常见问题](https://github.com/jim-xie-cn/FreeAeon-ML/issues)
+
 
 ---
 
