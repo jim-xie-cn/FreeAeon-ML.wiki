@@ -90,6 +90,9 @@ Welcome to the FreeAeon-ML wiki!
 * 分布式计算
 * 多客户端并发支持
 
-## 📌 使用帮助
+## 📌 项目文档
 
-https://github.com/jim-xie-cn/FreeAeon-ML/blob/main/docs/markdown/index.md
+[使用帮助](https://github.com/jim-xie-cn/FreeAeon-ML/blob/main/docs/markdown/index.md)
+[常见问题](https://github.com/jim-xie-cn/FreeAeon-ML/issues)
+
+
