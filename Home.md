@@ -1,6 +1,12 @@
-# Welcome to the FreeAeon-ML wiki!  
+# 📦 FreeAeon-ML 机器学习工具包 
 
-## 📦 机器学习工具包 使用说明
+## 项目文档
+- [使用帮助](https://github.com/jim-xie-cn/FreeAeon-ML/blob/main/docs/markdown/index.md)
+- [常见问题](https://github.com/jim-xie-cn/FreeAeon-ML/issues)
+
+---
+
+## 功能简介
 
 本工具包按照机器学习的典型流程设计，并提供完整的演示代码，方便快速上手。  
 涵盖 **数据探索 → 数据预处理 → 特征选择 → 模型训练 → 模型评估 → 可视化与扩展** 等阶段。
@@ -97,12 +103,6 @@
 - GPU 加速  
 - 分布式计算  
 - 多客户端并发支持  
-
----
-
-## 📌 项目文档
-- [使用帮助](https://github.com/jim-xie-cn/FreeAeon-ML/blob/main/docs/markdown/index.md)
-- [常见问题](https://github.com/jim-xie-cn/FreeAeon-ML/issues)
 
 ---
 
