@@ -2,6 +2,8 @@ Welcome to the FreeAeon-ML wiki!
 
 # 功能介绍
 
+https://github.com/jim-xie-cn/FreeAeon-ML/blob/main/docs/markdown/index.md
+
 ````md
 # 📦 机器学习工具包 使用说明
 
